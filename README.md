@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0200-number-of-islands) |
 | [0217-contains-duplicate](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0283-move-zeroes) |
 | [0396-rotate-function](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0396-rotate-function) |
 | [0472-concatenated-words](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0472-concatenated-words) |
 | [0494-target-sum](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0494-target-sum) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0061-rotate-list](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0061-rotate-list) |
 | [0189-rotate-array](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0344-reverse-string) |
 | [0876-middle-of-the-linked-list](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
