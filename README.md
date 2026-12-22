@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0494-target-sum](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0494-target-sum) |
 | [0643-maximum-average-subarray-i](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0704-binary-search) |
+| [0746-min-cost-climbing-stairs](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0746-min-cost-climbing-stairs) |
 | [0977-squares-of-a-sorted-array](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
 | [0994-rotting-oranges](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0994-rotting-oranges) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/sarpitmishra2006/LEETCODE/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0472-concatenated-words](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0472-concatenated-words) |
 | [0494-target-sum](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0509-fibonacci-number) |
+| [0746-min-cost-climbing-stairs](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0746-min-cost-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/sarpitmishra2006/LEETCODE/tree/master/1137-n-th-tribonacci-number) |
 | [1143-longest-common-subsequence](https://github.com/sarpitmishra2006/LEETCODE/tree/master/1143-longest-common-subsequence) |
 ## Binary Search
