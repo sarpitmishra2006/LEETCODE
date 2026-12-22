@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0472-concatenated-words](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0472-concatenated-words) |
 | [0494-target-sum](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0494-target-sum) |
 | [0643-maximum-average-subarray-i](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0643-maximum-average-subarray-i) |
+| [0674-longest-continuous-increasing-subsequence](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0704-binary-search](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0704-binary-search) |
 | [0746-min-cost-climbing-stairs](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0746-min-cost-climbing-stairs) |
 | [0977-squares-of-a-sorted-array](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
