@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0283-move-zeroes) |
+| [0295-find-median-from-data-stream](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0295-find-median-from-data-stream) |
 | [0344-reverse-string](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0344-reverse-string) |
 | [0876-middle-of-the-linked-list](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0268-missing-number) |
+| [0295-find-median-from-data-stream](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0295-find-median-from-data-stream) |
 | [0389-find-the-difference](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0389-find-the-difference) |
 | [0472-concatenated-words](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0472-concatenated-words) |
 | [0977-squares-of-a-sorted-array](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
@@ -276,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0155-min-stack) |
+| [0295-find-median-from-data-stream](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0295-find-median-from-data-stream) |
 ## Z Algorithm
 |  |
 | ------- |
@@ -350,8 +353,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0215-kth-largest-element-in-an-array) |
+| [0295-find-median-from-data-stream](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0295-find-median-from-data-stream) |
 ## Quickselect
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0215-kth-largest-element-in-an-array) |
+## Data Stream
+|  |
+| ------- |
+| [0295-find-median-from-data-stream](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0295-find-median-from-data-stream) |
 <!---LeetCode Topics End-->
