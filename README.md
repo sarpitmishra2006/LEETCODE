@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0042-trapping-rain-water) |
 | [0066-plus-one](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0073-set-matrix-zeroes) |
+| [0075-sort-colors](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0075-sort-colors) |
 | [0079-word-search](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0084-largest-rectangle-in-histogram) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0042-trapping-rain-water](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0061-rotate-list) |
+| [0075-sort-colors](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0189-rotate-array) |
@@ -72,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0015-3sum) |
+| [0075-sort-colors](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0215-kth-largest-element-in-an-array) |
@@ -391,4 +394,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0084-largest-rectangle-in-histogram) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/sarpitmishra2006/LEETCODE/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
